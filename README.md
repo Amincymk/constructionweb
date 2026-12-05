@@ -13,7 +13,7 @@ HTML5 + Tailwind CSS (CDN) + vanilla JavaScript. No backend.
 Until then the form shows an honest "not connected" message and sends nothing. Success is shown only when Formspree returns an OK response.
 
 ## Before going live
-Replace `https://www.example.com` (canonical, Open Graph, JSON-LD, robots.txt, sitemap.xml) with the real domain.
+Replace `https://www.abamacobuilders.com` (canonical, Open Graph, JSON-LD, robots.txt, sitemap.xml) with the real domain.
 
 ## Deploy (static hosting)
 Upload the folder contents to Netlify, Vercel, Cloudflare Pages, GitHub Pages or any web host. All paths are relative (./), so subdirectory hosting works.
